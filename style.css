@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+}
+
+/* Calculator */
+.calculator {
+  width: 320px;
+  padding: 20px;
+  border-radius: 30px;
+  background: black;
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 100px;
+  background: black;
+  border: none;
+  color: white;
+  font-size: 48px;
+  text-align: right;
+  padding: 20px;
+  margin-bottom: 10px;
+}
+
+/* Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Buttons Base */
+button {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Number Buttons */
+button {
+  background: #333;
+  color: white;
+}
+
+button:hover {
+  background: #444;
+}
+
+/* Operator Buttons */
+button:nth-child(4n) {
+  background: #ff9500;
+  color: white;
+}
+
+button:nth-child(4n):hover {
+  background: #ffaa33;
+}
+
+/* Top Buttons (AC, %, ⌫) */
+button:nth-child(1),
+button:nth-child(2),
+button:nth-child(3) {
+  background: #a5a5a5;
+  color: black;
+}
+
+button:nth-child(1):hover,
+button:nth-child(2):hover,
+button:nth-child(3):hover {
+  background: #c7c7c7;
+}
+
+/* Zero Button */
+.zero {
+  grid-column: span 2;
+  width: 100%;
+  border-radius: 40px;
+  text-align: left;
+  padding-left: 28px;
+}
